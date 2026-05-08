@@ -1,0 +1,15 @@
+### Gradle ###
+.gradle/
+build/
+
+### IntelliJ IDEA ###
+.idea/
+*.iml
+out/
+
+### Mac OS ###
+.DS_Store
+
+### Claude ###
+.claude/
+CLAUDE.md
